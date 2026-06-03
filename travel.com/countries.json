@@ -1,0 +1,126 @@
+{
+  "version": "2026.06",
+  "updated_at": "2026-06-03",
+  "countries": [
+    {
+      "country_code": "Vietnam",
+      "country_name_ja": "ベトナム",
+      "template_id": "vietnam"
+    },
+    {
+      "country_code": "Indonesia",
+      "country_name_ja": "インドネシア",
+      "template_id": "indonesia"
+    },
+    {
+      "country_code": "India",
+      "country_name_ja": "インド",
+      "template_id": "india"
+    },
+    {
+      "country_code": "Egypt",
+      "country_name_ja": "エジプト",
+      "template_id": "egypt"
+    },
+    {
+      "country_code": "Cambodia",
+      "country_name_ja": "カンボジア",
+      "template_id": "cambodia"
+    },
+    {
+      "country_code": "SriLanka",
+      "country_name_ja": "スリランカ",
+      "template_id": "sri_lanka"
+    },
+    {
+      "country_code": "UnitedArabEmirates",
+      "country_name_ja": "UAE",
+      "template_id": "uae"
+    },
+    {
+      "country_code": "Turkey",
+      "country_name_ja": "トルコ",
+      "template_id": "turkey"
+    },
+    {
+      "country_code": "Maldives",
+      "country_name_ja": "モルディブ",
+      "template_id": "maldives"
+    },
+    {
+      "country_code": "Mexico",
+      "country_name_ja": "メキシコ",
+      "template_id": "mexico"
+    },
+    {
+      "country_code": "Thailand",
+      "country_name_ja": "タイ",
+      "template_id": "thailand"
+    },
+    {
+      "country_code": "Singapore",
+      "country_name_ja": "シンガポール",
+      "template_id": "singapore"
+    },
+    {
+      "country_code": "Philippines",
+      "country_name_ja": "フィリピン",
+      "template_id": "philippines"
+    },
+    {
+      "country_code": "Malaysia",
+      "country_name_ja": "マレーシア",
+      "template_id": "malaysia"
+    },
+    {
+      "country_code": "Taiwan",
+      "country_name_ja": "台湾",
+      "template_id": "taiwan"
+    },
+    {
+      "country_code": "HongKong",
+      "country_name_ja": "香港",
+      "template_id": "hong_kong"
+    },
+    {
+      "country_code": "UnitedStates",
+      "country_name_ja": "アメリカ",
+      "template_id": "esta"
+    },
+    {
+      "country_code": "Canada",
+      "country_name_ja": "カナダ",
+      "template_id": "canada_eta"
+    },
+    {
+      "country_code": "UnitedKingdom",
+      "country_name_ja": "イギリス",
+      "template_id": "uk_eta"
+    },
+    {
+      "country_code": "Australia",
+      "country_name_ja": "オーストラリア",
+      "template_id": "australia_eta"
+    },
+    {
+      "country_code": "NewZealand",
+      "country_name_ja": "ニュージーランド",
+      "template_id": "nzeta"
+    },
+    {
+      "country_code": "SouthKorea",
+      "country_name_ja": "韓国",
+      "template_id": "korea"
+    },
+    {
+      "country_code": "China",
+      "country_name_ja": "中国",
+      "template_id": "china"
+    },
+    {
+      "country_code": "SchengenArea",
+      "country_name_ja": "シェンゲン協定加盟国",
+      "template_id": "schengen"
+    }
+  ]
+}
